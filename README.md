@@ -1,12 +1,12 @@
-# Hi, I’m Claire Kang
+# Hi, I’m Claire Kang 👋
 
-**Project management**
+**Project management 📑**
 
 I helped engineering teams, hospital staff and AI vendors agree on what needs to happen before they can test a new integration. My background is in computational medicine and neuroscience.
 
 ## Coordinating AI integrations at ezCaretech
 
-As an AI Engineer, I coordinated integration planning and testing with vendors across a project involving **four university hospitals**.
+As an AI Engineer, I coordinated integration planning and testing with vendors across a project involving four university hospitals.
 
 One question kept coming up in different forms. When a vendor says an integration is ready, what can the hospital actually test?
 
